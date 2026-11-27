@@ -1,18 +1,18 @@
 # Sistema de Gestão e Inventário de Equipamentos Informáticos
 
-**PAP 2027 – TGPSI, Escola Secundária de Vergílio Ferreira**
+**PAP 2027 – TGPSI, Escola Secundária de Virgílio Ferreira
 
 Aluno: Leandro Costa · Turma 12.º 13.ª
 Professor orientador: Jorge Silva
 
 ## Descrição
 
-Este projeto consiste no desenvolvimento de um website para gerir equipamentos informáticos de uma escola. Vai permitir registar equipamentos, consultar informações, alterar dados e eliminar registos. O objetivo é facilitar a organização dos equipamentos e saber onde se encontram e em que estado estão.
+Este projeto consiste no desenvolvimento de um website para gerir os equipamentos informáticos de uma escola. O website permitirá adicionar, consultar, editar, eliminar e pesquisar equipamentos. O objetivo é facilitar a organização dos equipamentos e permitir consultar onde se encontram e em que estado estão.
 
 ## Objetivos
 
 - Facilitar a gestão dos equipamentos informáticos da escola.
-- Permitir consultar a localização e o estado dos equipamentos.
+- Permitir consultar os equipamentos, a sua localização e o seu estado.
 - Melhorar a organização e o controlo dos equipamentos.
 
 ## Funcionalidades
