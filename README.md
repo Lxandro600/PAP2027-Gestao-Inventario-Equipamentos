@@ -1,55 +1,35 @@
-# Sistema de Gestão e Inventário de Equipamentos Informáticos
-
-**PAP 2027 – TGPSI, Escola Secundária de Virgílio Ferreira
-
-Aluno: Leandro Costa · Turma 12.º 13.ª
-Professor orientador: Jorge Silva
-
-## Descrição
-
-Este projeto consiste no desenvolvimento de um website para gerir os equipamentos informáticos de uma escola. O website permitirá adicionar, consultar, editar, eliminar e pesquisar equipamentos. O objetivo é facilitar a organização dos equipamentos e permitir consultar onde se encontram e em que estado estão.
-
-## Objetivos
-
-- Facilitar a gestão dos equipamentos informáticos da escola.
-- Permitir consultar os equipamentos, a sua localização e o seu estado.
-- Melhorar a organização e o controlo dos equipamentos.
-
 ## Funcionalidades
 
-### Núcleo mínimo (obrigatório)
-
-- [ ] Registar equipamentos informáticos.
-- [ ] Consultar informações dos equipamentos.
-- [ ] Alterar dados dos equipamentos.
-- [ ] Eliminar registos.
-
-### Extras (se houver tempo)
-
-- [ ] Funcionalidades adicionais a definir durante o desenvolvimento.
+- Registar equipamentos informáticos.
+- Consultar informações dos equipamentos.
+- Alterar dados dos equipamentos.
+- Eliminar registos.
+- Pesquisar equipamentos.
 
 ## Tecnologias
 
 | Camada | Tecnologia |
 | --- | --- |
-| Interface | HTML e CSS |
+| Interface | HTML, CSS e Bootstrap |
 | Servidor | PHP |
 | Base de dados | MySQL |
-| Outras | A definir |
+| Ferramentas | Visual Studio Code e GitHub |
 
-## Base de dados (tabelas previstas)
+## Base de dados
 
-- Tabelas a definir durante a modelação da base de dados.
+A base de dados será constituída pelas seguintes tabelas:
+
+- Equipamentos
+- Categorias
+- Salas
+- Utilizadores
 
 ## Planeamento
 
-| Fase | Período | Estado |
-| --- | --- | --- |
-| Análise e modelação da base de dados | Novembro | Por fazer |
-| Desenvolvimento do núcleo mínimo | Dezembro – Março | Por fazer |
-| Testes e correções | Abril | Por fazer |
-| Relatório e apresentação | Maio – Junho | Por fazer |
-
-## Registo de progresso
-
-- 30/10/2026 – Criação do repositório e apresentação inicial do projeto.
+| Fase | Período |
+| --- | --- |
+| Planeamento, requisitos e protótipo | Dezembro de 2026 |
+| Criação da base de dados e início das funcionalidades | Janeiro de 2027 |
+| Desenvolvimento do website | Fevereiro – Abril de 2027 |
+| Testes e correção de problemas | Maio de 2027 |
+| Conclusão do website e do relatório PAP | Junho de 2027 |
